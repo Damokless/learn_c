@@ -4,7 +4,7 @@ void	ft_print_alphabet(void)
 {
 	static char	alphabet[27] = "abcdefghijklmnopqrstuvwxyz";
 
-	write(1, &alphabet, 26);
+	write(1, alphabet, 26);
 }
 
 int	main(void)
