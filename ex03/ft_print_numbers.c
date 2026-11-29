@@ -2,10 +2,10 @@
 
 void	ft_print_numbers(void)
 {
-	int	digit;
+	char	digit;
 
-	digit = 48;
-	while (digit <= 57)
+	digit = '0';
+	while (digit <= '9')
 	{
 		write(1, &digit, 1);
 		digit++;
