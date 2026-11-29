@@ -2,9 +2,14 @@
 
 void	ft_print_reverse_alphabet(void)
 {
-	static char	alphabet[27] = "zyxwvutsrqponmlkjihgfedcba";
+	char	latest_letter_of_alphabet;
 
-	write(1, alphabet, 26);
+	latest_letter_of_alphabet = 'z';
+	while (latest_letter_of_alphabet >= 'a')
+	{
+		write(1, &latest_letter_of_alphabet, 1);
+		latest_letter_of_alphabet--;
+	}
 }
 
 int	main(void)

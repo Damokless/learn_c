@@ -2,9 +2,14 @@
 
 void	ft_print_alphabet(void)
 {
-	static char	alphabet[27] = "abcdefghijklmnopqrstuvwxyz";
+	char	first_letter_of_alphabet;
 
-	write(1, alphabet, 26);
+	first_letter_of_alphabet = 'a';
+	while (first_letter_of_alphabet <= 'z')
+	{
+		write(1, &first_letter_of_alphabet, 1);
+		first_letter_of_alphabet++;
+	}
 }
 
 int	main(void)
