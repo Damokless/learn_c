@@ -16,7 +16,7 @@ void ft_putnbr(int nb)
 		index++;
 		copy_nb /= 10;
 	}
-	while (index >= 0) {
+	while (index > 0) {
 	index--;
 	reversed_string_of_int[reversed_index] = string_of_int[index];
 	reversed_index++;
@@ -36,8 +36,8 @@ int	main(void)
 	ft_putnbr(5);
 	ft_putnbr(0);
 	ft_putnbr(2147483647);
-	// ft_putnbr(-1);
-	// ft_putnbr(-10);
-	// ft_putnbr(-1000);
-	// ft_putnbr(-2147483647);
+	ft_putnbr(-1);
+	ft_putnbr(-10);
+	ft_putnbr(-1000);
+	ft_putnbr(-2147483647);
 }
