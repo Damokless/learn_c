@@ -7,7 +7,10 @@ void	recursive_loop(int depth, int position, char string_of_int[10], int min)
 	if (position == depth)
 	{
 		write(1, string_of_int, depth);
-		write(1, ", ", 2);
+		if (string_of_int[0] - '0' != 10 - depth)
+		{
+			write(1, ", ", 2);
+		}
 	}
 	else
 	{
